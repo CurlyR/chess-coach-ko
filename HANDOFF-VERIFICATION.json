@@ -1,15 +1,16 @@
 {
-  "version": "1.3.13",
+  "version": "1.3.14",
   "verifiedAt": "2026-11-30",
   "rebuildMatchesRelease": true,
-  "sourceZip": "chess-coach-ko-source-v1.3.13.zip",
-  "sourceZipSha256": "6fede40205041a1e90d2e7e5cac7eabf1c0178518b3b4955435fb3975f579a8b",
-  "files": {
-    "coaches-ko.user.js": "655d8fccb21f78523e59b7c2ea1794b554082efa487e3a9c2f89bcc8ceb98231",
-    "coaches-ko.meta.js": "6f86c0671d9b37a725ac479398f1d114abe8ca8b5aefa5060a529cc9158e1e5d"
-  },
   "buildTests": "passed",
   "reportedTests": "passed",
-  "uniqueUnreviewedSources": 36510,
-  "openDriveReports": 18
+  "sourceZip": "chess-coach-ko-source-v1.3.14.zip",
+  "sourceZipSha256": "ac6d43e1518af3b175f22d78323c9f7783f56af19b6fcc11679b258844bd3438",
+  "files": {
+    "coaches-ko.user.js": "25777821c8357af84f3f8bccc5304dcd0f43d83e59cfd2dd3c0096be20754aa4",
+    "coaches-ko.meta.js": "4b9e45e17095e17d71a4e7db490b8c665a9dbe917c42cf26d661121ab5140889"
+  },
+  "uniqueUnreviewedSources": 36506,
+  "previouslyOpenDriveReports": 18,
+  "remainingInThatSnapshot": 0
 }
