@@ -27,7 +27,7 @@ python coach-corpus/translation/preview-server.py
 - test-*.cjs: 표시, 코치 식별, 문장 조합, 오류 기록, 회귀 검사.
 - collector/receiver.gs: 개인 값이 없는 Apps Script 수신기 템플릿. 실제 수신 서버에 그대로 덮어쓰지 마세요.
 
-common-review 배치를 바꾸었다면 python coach-corpus/translation/common-review/apply.py로 결과를 재생성합니다. 이 명령은 진행 파일의 배포 완료 표시를 초기화합니다. 기존 10,593문구 목록은 완료됐으므로 새 신고와 실제 재현에 집중하세요.
+common-review 배치를 바꾸었다면 python coach-corpus/translation/common-review/apply.py로 결과를 재생성합니다. 이 명령은 진행 파일의 배포 완료 표시를 초기화합니다. 기존 10,593문구 목록의 완료는 전체 검수 완료를 뜻하지 않습니다. complete-review/STATUS.json과 queue.json에 별도로 남은 전체 검수 대상을 기록했습니다.
 
 ## 개인정보와 테스트 입력
 
@@ -35,7 +35,7 @@ received-*.json과 observations.json이라는 이름은 기존 빌드 호환을 
 
 ## 수정과 배포
 
-새 번역을 승인 사전에 넣고 빌드와 재현 검사를 통과시킵니다. 버전은 build-userscript.cjs, userscript-runtime.js 및 README에서 함께 갱신합니다. name과 namespace는 유지하세요. 생성된 release/coaches-ko.user.js, release/coaches-ko.meta.js, release/README.md만 저장소 루트의 배포 파일로 교체합니다. 공개 raw 파일과 로컬 결과의 해시가 같은지 확인하세요. 사용자 브라우저에는 업데이트 확인 후 새로고침이 필요합니다.
+새 번역을 승인 사전에 넣고 빌드와 재현 검사를 통과시킵니다. 버전은 build-userscript.cjs, userscript-runtime.js 및 README에서 함께 갱신합니다. name과 namespace는 유지하세요. 생성된 사용자 스크립트·메타·README와 함께 개발 안내 및 해당 버전 소스 ZIP도 게시합니다. 매 배포마다 Google Drive의 최신 소스·설치 파일·인수인계 문서를 갱신하고 읽기 검증까지 완료합니다. 자세한 기준은 루트 AGENTS.md를 따릅니다. 공개 raw 파일과 로컬 결과의 해시가 같은지 확인하세요. 사용자 브라우저에는 업데이트 확인 후 새로고침이 필요합니다.
 
 소스를 수정한 다음에는 이 압축파일도 새 버전으로 갱신하거나, 압축을 푼 소스 트리를 Git으로 관리해 주세요. 저장소 루트의 배포 파일만 고치면 다음 원본 빌드에서 변경이 사라질 수 있습니다.
 
@@ -63,3 +63,9 @@ v1.3.13: 퍼즐 시작 안내 7개 추가. test-puzzle-lobby.cjs에서 줄바꿈
 
 
 v1.3.13: 홈·레슨 경로를 지원하고 신고된 안내·제목을 추가했습니다. 한자 혼입 260개를 원문 대조 후 reviewed-nov30-overrides.json으로 수정했습니다. 빌드는 배포 사전의 한자 혼입 시 실패합니다. test-nov30.cjs는 신고 문구, 두 코치와 미확인 코치, 레슨 제목, 화면 전환 복원, 원문·외부 텍스트 보존을 확인합니다. 동영상 음성 및 모든 레슨 내용의 번역을 제공하는 것은 아닙니다.
+
+## 2026-11-30 인수인계 상태
+
+공개 실행 버전은 v1.3.13입니다. 이번 소스 묶음은 실행 코드를 바꾸지 않고 개발 메타데이터·배포 규칙·미완료 작업 인수인계를 보완했습니다. 전체 배포 사전에서 미검수 고유 원문 36,510개가 남아 있으며 검수 완료로 표시하지 않았습니다. complete-review/queue.json은 원문과 기존 초안, groups.json은 검토용 묶음입니다. STATUS.json은 정확한 완료 범위를 기록합니다. drive-open-cases.json에는 기존 Drive 신고 중 v1.3.13에서 아직 번역되지 않는 18개 원문이 있습니다. 개인 기록 시각·계정·대국 주소는 포함하지 않습니다.
+
+집에서 이어가기: 먼저 npm run setup, npm run build, npm run test:reported를 실행하세요. 그다음 미해결 신고 18개와 전체 미검수 목록을 처리합니다. 자동 검사 통과를 문장 의미 검수 완료로 간주하지 마세요. 레슨 화면 탐지는 지원하지만 모든 레슨 텍스트 및 동영상 음성이 번역된 상태는 아닙니다.

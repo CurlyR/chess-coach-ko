@@ -1,0 +1,15 @@
+{
+  "version": "1.3.13",
+  "verifiedAt": "2026-11-30",
+  "rebuildMatchesRelease": true,
+  "sourceZip": "chess-coach-ko-source-v1.3.13.zip",
+  "sourceZipSha256": "6fede40205041a1e90d2e7e5cac7eabf1c0178518b3b4955435fb3975f579a8b",
+  "files": {
+    "coaches-ko.user.js": "655d8fccb21f78523e59b7c2ea1794b554082efa487e3a9c2f89bcc8ceb98231",
+    "coaches-ko.meta.js": "6f86c0671d9b37a725ac479398f1d114abe8ca8b5aefa5060a529cc9158e1e5d"
+  },
+  "buildTests": "passed",
+  "reportedTests": "passed",
+  "uniqueUnreviewedSources": 36510,
+  "openDriveReports": 18
+}
