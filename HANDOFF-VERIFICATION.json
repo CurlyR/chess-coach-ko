@@ -1,12 +1,12 @@
 {
-  "version": "1.3.16",
+  "version": "1.3.17",
   "date": "2026-12-06",
   "scannedUniqueSources": 63514,
-  "reviewedCorrections": 1757,
-  "terminologyOnlyCorrections": 137,
-  "remainingUnreviewedUniqueSources": 34505,
+  "reviewedCorrections": 111,
+  "terminologyOnlyCorrections": 867,
+  "remainingUnreviewedUniqueSources": 34394,
   "foreignAlphabetSources": 0,
-  "latinCandidateSourcesIncludingProperNamesAndNotation": 1347,
+  "latinCandidateSourcesIncludingProperNamesAndNotation": 1344,
   "fullSemanticReviewComplete": false,
   "liveChessComVerified": false,
   "notes": [
@@ -16,23 +16,18 @@
     "Raw historical drafts preserved. Remaining English can include notation and proper names; candidates are not confirmed errors."
   ],
   "sourceManifestVerified": true,
-  "manifestFiles": 154,
+  "manifestFiles": 169,
   "cleanRebuildIdentical": true,
   "buildAndReportedTestsPassed": true,
-  "githubPublished": true,
-  "driveUpdated": true,
-  "userBrowserInstalled": false,
+  "githubPublished": false,
+  "driveUpdated": false,
+  "userBrowserVersionVerified": false,
   "hashes": {
-    "coaches-ko.user.js": "f567b3aeea10c9c6032230d6cd97661bc1b80d3e579128e755f94d0f1d45b6b1",
-    "coaches-ko.meta.js": "327c89c3827a290a67d2b325901ba2ca86d1ea02a3d6fe07b4701148133b158c",
-    "README.md": "dd6775b476bf4c4abdc59ad29c1a7acda2babcd768dc9c3093b93ced2768198f",
-    "DEVELOPMENT.md": "5abb29e0871da1e7459a82c32ed7dfcd3aace49347e71c0ebac6f21e5f2db2fa",
-    "chess-coach-ko-source-v1.3.16.zip": "86acfbe939c28660f6e3e6f543ac08fdac597f1a3cd9f093ff9017dc01b55974"
+    "coaches-ko.user.js": "7f2842f3d2e36a1935948bbe4d7b1972b82f075169dffec36b1b26558e60543e",
+    "coaches-ko.meta.js": "7fe0a0595fe6117a8c8b61f97fb056db4cbb045a2d57f28315c287879f05d194",
+    "README.md": "a945d9811c90a2afc568a72e47af1fd22af356f6f2afeabefdf73632db6bd086",
+    "DEVELOPMENT.md": "40784ac9963bc010160fc83413b1d872618a0a0048971cadb8afd446e4e2bfe4",
+    "chess-coach-ko-source-v1.3.17.zip": "2b3f598909fd58ff7821a50ced1b8f5ce3407dde1d8564c87a41c2f638d978a1"
   },
-  "releaseCommit": "2857864581a2c43bfded0cfaf5a61aa67b697124",
-  "githubFixedDownloadsVerified": true,
-  "githubMainVersion": "1.3.16",
-  "driveSourceScriptDevelopmentSHA256Verified": true,
-  "driveHandoffReadbackVerified": true,
-  "driveHistoryPreserved": true
+  "driveSourceScriptDevelopmentSHA256Verified": true
 }
