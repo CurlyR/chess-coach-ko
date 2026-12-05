@@ -1,6 +1,6 @@
 {
   "version": "1.3.18",
-  "recordedAtUTC": "2026-12-05T18:21:17.428036+00:00",
+  "recordedAtUTC": "2026-12-05T18:24:48.869735+00:00",
   "userDate": "2026-12-06",
   "userTimezone": "Asia/Seoul",
   "review": {
@@ -142,15 +142,108 @@
     "reinstallationRequired": false
   },
   "github": {
-    "status": "pending"
+    "status": "verified",
+    "commit": "eaaff14839981066c57d5b69c5bc9e79e5a0a202",
+    "pinnedFiles": [
+      {
+        "name": "coaches-ko.user.js",
+        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/eaaff14839981066c57d5b69c5bc9e79e5a0a202/coaches-ko.user.js",
+        "sha256": "f28f40f24587c0a7f73567e33f2334c3f72ab0d704d50854fcb1e92f2da28c4a",
+        "bytes": 19496651,
+        "verified": true
+      },
+      {
+        "name": "coaches-ko.meta.js",
+        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/eaaff14839981066c57d5b69c5bc9e79e5a0a202/coaches-ko.meta.js",
+        "sha256": "18616cd1d3163a479c694549600cdf32ffd8c258f923802596efd70b9eb6dfbe",
+        "bytes": 820,
+        "verified": true
+      },
+      {
+        "name": "README.md",
+        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/eaaff14839981066c57d5b69c5bc9e79e5a0a202/README.md",
+        "sha256": "572842205ae192b2815be22bfc8928db0b2341a2a2ea6bd14db11f957df76b43",
+        "bytes": 11289,
+        "verified": true
+      },
+      {
+        "name": "DEVELOPMENT.md",
+        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/eaaff14839981066c57d5b69c5bc9e79e5a0a202/DEVELOPMENT.md",
+        "sha256": "96ce81ceba52c91628c0869072ef74f25625c0202794ea81e2aab3655f0082e6",
+        "bytes": 8621,
+        "verified": true
+      },
+      {
+        "name": "chess-coach-ko-source-v1.3.18.zip",
+        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/eaaff14839981066c57d5b69c5bc9e79e5a0a202/chess-coach-ko-source-v1.3.18.zip",
+        "sha256": "1ee9189f9718594ae60a907832d035d330165f9ed3b5d3901d636a7e33cfcfba",
+        "bytes": 31005666,
+        "verified": true
+      }
+    ],
+    "mainFiles": [
+      {
+        "name": "coaches-ko.meta.js",
+        "sha256": "18616cd1d3163a479c694549600cdf32ffd8c258f923802596efd70b9eb6dfbe",
+        "matchesRelease": true,
+        "version1318": true
+      },
+      {
+        "name": "coaches-ko.user.js",
+        "sha256": "f28f40f24587c0a7f73567e33f2334c3f72ab0d704d50854fcb1e92f2da28c4a",
+        "matchesRelease": true,
+        "version1318": true
+      }
+    ]
   },
   "drive": {
-    "status": "pending"
+    "status": "verified",
+    "sameFileIDsPreserved": true,
+    "artifacts": [
+      {
+        "id": "13HRDIpwOXjDjoHqMru6pZczwnHAD_Va3",
+        "name": "chess-coach-ko-source-v1.3.18.zip",
+        "bytes": 31005666,
+        "sha256": "1ee9189f9718594ae60a907832d035d330165f9ed3b5d3901d636a7e33cfcfba",
+        "readbackVerified": true
+      },
+      {
+        "id": "1sqOvdEDPv9axJ3Lyx35JO-lDca2cIAus",
+        "name": "coaches-ko.user.js",
+        "bytes": 19496651,
+        "sha256": "f28f40f24587c0a7f73567e33f2334c3f72ab0d704d50854fcb1e92f2da28c4a",
+        "readbackVerified": true
+      },
+      {
+        "id": "1n1PkISU1qsDn3n9Ly4ES951ffwEr_S_c",
+        "name": "DEVELOPMENT.md",
+        "bytes": 8621,
+        "sha256": "96ce81ceba52c91628c0869072ef74f25625c0202794ea81e2aab3655f0082e6",
+        "readbackVerified": true
+      },
+      {
+        "id": "13NpzTjelBm7cAuQpTR0UqhkB0GDMj9K_",
+        "name": "Chess_전체검수_완료_검수기록_v1.3.18.zip",
+        "bytes": 31005666,
+        "sha256": "1ee9189f9718594ae60a907832d035d330165f9ed3b5d3901d636a7e33cfcfba",
+        "readbackVerified": true
+      }
+    ],
+    "handoffDocument": {
+      "documentId": "1wYklJIz8zdI2ayADy21wFMnYuGBM23wdxrOUPPuSiTs",
+      "title": "Chess.com 코치 한국어 인수인계 — v1.3.18 — 전체 활성 검수 완료 — 2026-12-06",
+      "revisionId": "AHj4eMQOcELqryUodrhQxayCpyh4HXTM4svljjveu5MaUuR7M1Rf9KyCdC_cb1-oXNXIWQJSsJhXgU4kHOlax_eluJS2vXwCfCMiuCv075M",
+      "readbackVerified": true,
+      "priorHistoryPreserved": true,
+      "url": "https://docs.google.com/document/d/1wYklJIz8zdI2ayADy21wFMnYuGBM23wdxrOUPPuSiTs/edit"
+    }
   },
   "limits": {
     "liveChessVerified": false,
     "userBrowserVersionVerified": false,
     "videoAudioTranslated": false,
     "newUncollectedSourcesMayNeedReview": true
-  }
+  },
+  "completed": true,
+  "recordNote": "This record documents artifact commit eaaff14839981066c57d5b69c5bc9e79e5a0a202. A subsequent metadata-only commit publishes this verification record. Source ZIP and runtime artifacts are unchanged."
 }
