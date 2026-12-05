@@ -1,33 +1,33 @@
-# 개발 소스 인수인계 (v1.3.14)
+# 개발 소스 인수인계 (v1.3.15)
 
-집에서 수정할 수 있는 소스 ZIP입니다. 압축을 빈 폴더에 풀고 Node.js와 npm을 준비한 뒤 실행하세요.
+2026-12-06 배포 대상 v1.3.15. 사용자 승인에 따라 GitHub와 Drive의 같은 링크로 배포한다. 실제 게시·동기화 검증 결과는 배포 루트의 HANDOFF-VERIFICATION.json과 Drive 인수인계를 기준으로 확인한다. 사용자 브라우저 설치는 별도다.
+
+## 변경 내용
+
+배포 사전의 외국 문자 혼입 77개 고유 원문, 핀·갬빗 관련 한영 혼합 오타까지 합계 245개 고유 원문을 영어 원문과 대조해 재번역했다. reviewed-dec06-overrides.json이 최종 교정이다. 원시 초안과 이전 배치 기록은 보존하며 빌드 마지막에 정확 일치 교정을 병합한다.
+
+reviewed-dec06-reports.json에는 최근 v1.3.14 신고에서 확인한 영어 45문구를 번역했다. reported-dec06.json은 개인정보 없이 원문 50종만 담은 재현 입력이다. 교정과 겹치는 2문구 및 이미 한국어인 기보 안내 3문구를 포함한다. 런타임은 정확한 SAN+한국어 정오답 형식만 통과시켜 잘못된 미번역 수집을 방지한다.
+
+test-dec06.cjs는 두 코치와 미확인 코치, 290개 번역 정확 일치, 50개 신고 원문, 동적 말풍선 교체·원문 보존, 전체 활성 번역의 외국 문자 및 깨진 핀·갬빗 용어를 검사한다. 빌드에도 포함한다. 정상 기보와 ASCII 고유명사는 보존한다.
+
+## 재현
+
+Node.js/npm을 준비하고 빈 폴더에서 소스 ZIP을 해제한다.
 
 ```powershell
 npm run setup
 npm run build
 npm run test:reported
-python coach-corpus/translation/followup-preview-server.py
 ```
 
-미리보기 주소: http://127.0.0.1:8880/analysis/game/live/demo/review
-Python 3은 기존 검수 배치 및 미리보기에 사용합니다. 의존성은 잠금 파일로 설치합니다.
+출력은 coach-corpus/translation/release/에 있다. SOURCE-MANIFEST.json은 배포 소스 파일별 SHA-256이다. package-source.cjs는 소스 ZIP 생성 입력 폴더와 manifest를 만든다. 실행 후 PowerShell Compress-Archive로 생성 폴더의 내용물을 압축한다.
 
-## 이번 수정
+## 범위와 남은 작업
 
-수집된 히카루 원문의 UnnecessaryPawnMove-OpposingPersonal-1이 사전에 반영되지 않아 v1.3.13에서도 영어로 표시됐습니다. reviewed-nov30-followup.json에서 해당 폰 이동 해설과 기존 미해결 신고 18개에 필요한 원문·문장 조각을 직접 검수해 번역했습니다. test-nov30-followup.cjs는 전체 신고와 두 코치/미확인 코치, 따옴표·줄바꿈, 동적 교체, 원문·외부 텍스트 보존을 검사합니다.
+전체 미검수 고유 원문은 36,260개다. queue.json과 groups.json은 현재 배포 사전의 미검수 상태로 갱신했다. 외국 문자 검사를 통과했다고 모든 의미·맞춤법 검수가 끝난 것은 아니다. 일부 미검수 초안에 ASCII 영어 감탄사·용어가 남아 있으며 사전에 없는 새 영어 문구도 나올 수 있다. 원시 번역 JSONL에는 이전 초안이 보존되어 있으므로 활성 사전과 혼동하지 않는다. 동영상 음성·자막은 구현하지 않았다.
 
-## 남은 작업
+실제 Chess.com 화면과 사용자 브라우저 설치는 미검증이다. 자동 DOM 재현 검사는 실제 사이트 확인과 구분한다. 후속 작업에서는 현재 공개 버전과 Drive 인수인계의 배포 상태를 확인한다.
 
-전체 미검수 고유 원문은 36,506개이며 완료되지 않았습니다. complete-review/queue.json에 원문·기존 초안이 있습니다. STATUS.json은 현재 완료 범위입니다. drive-open-cases.json은 이전 미해결 신고 18개를 그대로 보존한 회귀 검사 입력이며, v1.3.14에서는 모두 번역됩니다. 이 결과는 이후 들어올 새 신고까지 해결했다는 뜻이 아닙니다. 홈·레슨 화면을 지원하지만 모든 레슨 내용과 동영상 음성/자막의 번역 완료는 아닙니다.
+## 개인정보
 
-## 주요 파일과 수정
-
-build-userscript.cjs는 사전 병합·검사·배포 파일을 생성합니다. userscript-runtime.js, reporter-runtime.js, context-runtime.js는 표시·기록·화면 문맥을 담당합니다. Magnus_coach.ko.jsonl, Hikaru_coach.ko.jsonl과 reviewed-*.json이 번역 입력입니다. common-review는 이전 고정 목록이며 완료 숫자를 전체 검수 완료로 해석하지 않습니다. 해당 배치를 수정할 때만 common-review/apply.py로 재생성하세요.
-
-## 매 배포의 필수 절차
-
-루트 AGENTS.md를 따릅니다. 버전과 안내를 맞추고 검사한 뒤 GitHub에 사용자 스크립트·메타·README·개발 안내·소스 ZIP을 게시합니다. Google Drive의 최신 소스·설치 파일·안내·검증 기록은 기존 ID로 교체하며 인수인계 Google Doc도 함께 갱신합니다. ZIP 파일별 해시는 SOURCE-MANIFEST.json으로 확인합니다. 별도 폴더에서 재빌드한 스크립트와 배포본의 일치, GitHub 커밋 고정 다운로드 및 Drive 재다운로드를 확인합니다. Drive 확인 전에는 전체 배포 완료라고 보고하지 않습니다.
-
-## 제외 자료
-
-개인 사건 시각·계정·대국 주소·시트 ID·연결 토큰·자격 증명·로컬 모델·작업 DB·node_modules·가상환경은 제외했습니다. received-*.json과 observations.json은 원문만 남긴 검사 입력입니다. collector/receiver.gs는 개인 값이 없는 템플릿이므로 실제 서버에 그대로 덮어쓰지 마세요. 개인 연결은 기존 비공개 시트를 이용합니다.
+원시 신고 시각·계정·대국 URL·시트 ID·토큰은 소스에 넣지 않는다. 기존 collector/receiver.gs는 개인 설정 없는 템플릿이며 실제 서버에 덮어쓰지 않는다.
