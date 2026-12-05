@@ -1,4 +1,35 @@
-# 개발 소스 인수인계 (v1.3.17)
+# 개발 소스 인수인계 (v1.3.18)
+
+2026-12-06 한국 시간 기준. 전체 활성 사전의 남은 의미 검수를 마쳤다. 기준 미검수 34,394개 중 34,389개를 대조·교정했고 원문 오류·승패 모호성 5개를 별도 제외했다. 활성 고유 원문 63,509개 전체의 미검수는 0개이며 보류 0개, 전체 제외는 기존 720개를 포함해 725개다. 공개 배포 여부와 최종 커밋·해시는 배포 루트 HANDOFF-VERIFICATION.json 및 Drive 인수인계를 확인한다. 아래 v1.3.17 내용은 과거 기록이다.
+
+## 이번 변경
+
+review-v1318/families.json은 v1.3.17 미검수 고유 원문 34,394개를 묶은 고정 문장군이다. reviewed-families.txt와 parallel-a~f.txt는 영어 원문과 기물별 변형을 직접 대조한 한국어 교정 입력이며, exact JSON은 단어가 기물을 뜻하지 않는 관용구의 개별 교정이다. 원시 초안과 기존 검수 이력을 보존하고 명시적으로 교정한 원문에만 새 승인 번역을 적용한다. evidence.json에는 원문·번역·문장군·입력 파일·SHA-256을 기록한다.
+
+검수 현황은 review-v1318/PROGRESS.json, ACTIVE-AUDIT.json과 complete-review/STATUS.json에 저장한다. 수치는 두 코치의 전체 활성 사전을 합친 고유 원문 기준이다. 기존 제외 720개와 새 원문 오류·승패 모호성 제외 5개를 EXCLUDED.json에 분리 기록한다. 제외 사유는 킹의 핀, Nbd7과 비숍 전개의 불일치, Bd3과 나이트 전개의 불일치, Black flagged의 단독 의미와 인접 시간승 문맥 충돌, supports the 뒤 목적어 누락이다. 의도한 기물·기보·승자를 추측하지 않고 원문으로 남긴다. 제외는 승인 번역으로 세지 않는다. 보류는 HELD.json에 별도 기록한다.
+
+복합 말풍선에서 말줄임표 뒤 공백이 없는 원문을 문장별로 합칠 때 공백이 추가되어 사전 대조가 실패하던 문제를 고쳤다. 원문의 실제 구간을 그대로 사용한다. 기물 치환 시 받침·조사·서술격 어미를 교정한다. 기존 자동 업데이트 주소와 스크립트 식별자는 유지하므로 재설치는 필요하지 않다.
+
+## 재현과 전체 완료 검사
+
+```sh
+npm run setup
+node coach-corpus/translation/review-v1318/apply.cjs
+node coach-corpus/translation/review-v1318/audit-progress.cjs
+node coach-corpus/translation/review-v1318/update-queue.cjs
+node coach-corpus/translation/review-v1318/check-notation.cjs
+npm run build
+npm run test:review
+npm run test:release
+```
+
+전체 완료 전에는 test:release가 실패해야 한다. 새 검사는 모든 기준 사전 항목의 보존, 명시적 교정·제외만 허용, 두 코치와 미확인 코치의 새 번역 전수 조회, 문장 조합, 원문 보존 및 DOM 표시를 검증한다. 기보 검사와 자동 검사는 직접 의미 검수의 대체물이 아니다. SOURCE-MANIFEST.json 검증 및 별도 폴더의 ZIP 재빌드·배포 스크립트 해시 대조 결과는 배포 확인 기록을 따른다.
+
+실제 사용자 브라우저의 실행 버전과 Chess.com 실시간 화면은 미확인이다. 동영상 음성·자막 번역은 구현하지 않았다. 새로운 미수집 대사가 생기면 추가 검수가 필요하다.
+
+---
+
+# 이전 배포 인수인계 (v1.3.17)
 
 2026-12-06 한국 시간 기준. GitHub와 Drive의 기존 링크로 배포하는 v1.3.17 소스다. 실제 게시·동기화 결과와 배포 커밋은 배포 루트 HANDOFF-VERIFICATION.json 및 Drive 인수인계를 확인한다. 기존 자동 업데이트 URL을 유지한다. 자동 갱신 이후 Chess.com 새로고침이 필요하며 재설치는 기본 절차가 아니다. 사용자 브라우저에서 실제 실행 중인 버전은 미확인이다.
 
