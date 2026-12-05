@@ -19,8 +19,8 @@
   "manifestFiles": 169,
   "cleanRebuildIdentical": true,
   "buildAndReportedTestsPassed": true,
-  "githubPublished": false,
-  "driveUpdated": false,
+  "githubPublished": true,
+  "driveUpdated": true,
   "userBrowserVersionVerified": false,
   "hashes": {
     "coaches-ko.user.js": "7f2842f3d2e36a1935948bbe4d7b1972b82f075169dffec36b1b26558e60543e",
@@ -29,5 +29,10 @@
     "DEVELOPMENT.md": "40784ac9963bc010160fc83413b1d872618a0a0048971cadb8afd446e4e2bfe4",
     "chess-coach-ko-source-v1.3.17.zip": "2b3f598909fd58ff7821a50ced1b8f5ce3407dde1d8564c87a41c2f638d978a1"
   },
-  "driveSourceScriptDevelopmentSHA256Verified": true
+  "driveSourceScriptDevelopmentSHA256Verified": true,
+  "releaseCommit": "897a3154b1c8d87b5140e91aebe278345fae2e73",
+  "githubFixedDownloadsVerified": true,
+  "githubMainVersion": "1.3.17",
+  "driveHandoffReadbackVerified": true,
+  "driveHistoryPreserved": true
 }
