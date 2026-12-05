@@ -9,13 +9,19 @@
   "latinCandidateCountIncludingProperNames": 1720,
   "sourceManifestVerified": true,
   "cleanRebuildIdentical": true,
-  "githubPublished": false,
-  "driveUpdated": "source_script_development_uploaded_verification_pending",
+  "githubPublished": true,
+  "driveUpdated": true,
   "userBrowserInstalled": false,
   "liveChessComVerified": false,
   "hashes": {
     "coaches-ko.user.js": "b0d6db87b4d0494a4f43a271a17e087fd34b5fd278213fec028b73bcd3bc494c",
     "coaches-ko.meta.js": "c673e299fa0bfdef009beba0db0748a37869fd544d0087afa61436de3168f12d",
     "chess-coach-ko-source-v1.3.15.zip": "51f02f5394135564915de716e9bd19f6e2bbfb41c433197cfca07f3f2c25f855"
-  }
+  },
+  "releaseCommit": "3c9cfc921b15e3a0244dcb6201906a87420ad509",
+  "githubFixedDownloadsVerified": true,
+  "githubMainVersion": "1.3.15",
+  "driveSourceScriptDevelopmentSHA256Verified": true,
+  "driveHandoffReadbackVerified": true,
+  "note": "Final ZIP differs from prepublication ZIP only in DEVELOPMENT.md publication-status prose and its manifest hash. Runtime bytes are unchanged."
 }
