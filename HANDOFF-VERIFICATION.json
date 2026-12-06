@@ -199,10 +199,96 @@
     "reinstallationRequired": false
   },
   "github": {
-    "status": "pending"
+    "status": "verified",
+    "artifactCommit": "04e5bfdbbbf448bb4a3971579435b03d1f0418cf",
+    "commitPinned": {
+      "coaches-ko.user.js": {
+        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/04e5bfdbbbf448bb4a3971579435b03d1f0418cf/coaches-ko.user.js",
+        "bytes": 19638630,
+        "sha256": "d35ef416b4cab383810727327306fd1fc47342cac16ff1dfe0505f93fc0f233a",
+        "matches": true
+      },
+      "coaches-ko.meta.js": {
+        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/04e5bfdbbbf448bb4a3971579435b03d1f0418cf/coaches-ko.meta.js",
+        "bytes": 820,
+        "sha256": "4314689c8fb5745423816baabba8d6f8bc310aa437d4927054e8db88210d485c",
+        "matches": true
+      },
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/04e5bfdbbbf448bb4a3971579435b03d1f0418cf/README.md",
+        "bytes": 11910,
+        "sha256": "f0fb38b583e3bea353254d10f76f9d4137f076c993acd72ef6d9fbc2aeb5db92",
+        "matches": true
+      },
+      "DEVELOPMENT.md": {
+        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/04e5bfdbbbf448bb4a3971579435b03d1f0418cf/DEVELOPMENT.md",
+        "bytes": 14843,
+        "sha256": "0776c3132a9b3d25620fd245dd0ef30b08ac99fdbc6b668d68180b34de0a03e0",
+        "matches": true
+      },
+      "AGENTS.md": {
+        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/04e5bfdbbbf448bb4a3971579435b03d1f0418cf/AGENTS.md",
+        "bytes": 4542,
+        "sha256": "54e12cce4aea6d8f56f2bfca14cf58dffdca33e7aef2721f0162a7c46a9f73b4",
+        "matches": true
+      },
+      "chess-coach-ko-source-v1.3.20.zip": {
+        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/04e5bfdbbbf448bb4a3971579435b03d1f0418cf/chess-coach-ko-source-v1.3.20.zip",
+        "bytes": 31352199,
+        "sha256": "7ef855f9acb7f2811e3e126a91349128c52f70e96f104f1a7575c84f4dd01692",
+        "matches": true
+      }
+    },
+    "main": {
+      "coaches-ko.user.js": {
+        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/main/coaches-ko.user.js",
+        "bytes": 19638630,
+        "sha256": "d35ef416b4cab383810727327306fd1fc47342cac16ff1dfe0505f93fc0f233a",
+        "matches": true
+      },
+      "coaches-ko.meta.js": {
+        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/main/coaches-ko.meta.js",
+        "bytes": 820,
+        "sha256": "4314689c8fb5745423816baabba8d6f8bc310aa437d4927054e8db88210d485c",
+        "matches": true
+      }
+    }
   },
   "drive": {
-    "status": "pending"
+    "status": "verified",
+    "sameIDsPreserved": true,
+    "files": [
+      {
+        "id": "13HRDIpwOXjDjoHqMru6pZczwnHAD_Va3",
+        "name": "chess-coach-ko-source-v1.3.20.zip",
+        "bytes": 31352199,
+        "sha256": "7ef855f9acb7f2811e3e126a91349128c52f70e96f104f1a7575c84f4dd01692"
+      },
+      {
+        "id": "13NpzTjelBm7cAuQpTR0UqhkB0GDMj9K_",
+        "name": "Chess_코치_검수_출처조사_이어하기_v1.3.20.zip",
+        "bytes": 31352199,
+        "sha256": "7ef855f9acb7f2811e3e126a91349128c52f70e96f104f1a7575c84f4dd01692"
+      },
+      {
+        "id": "1sqOvdEDPv9axJ3Lyx35JO-lDca2cIAus",
+        "name": "coaches-ko.user.js",
+        "bytes": 19638630,
+        "sha256": "d35ef416b4cab383810727327306fd1fc47342cac16ff1dfe0505f93fc0f233a"
+      },
+      {
+        "id": "1n1PkISU1qsDn3n9Ly4ES951ffwEr_S_c",
+        "name": "DEVELOPMENT.md",
+        "bytes": 14843,
+        "sha256": "0776c3132a9b3d25620fd245dd0ef30b08ac99fdbc6b668d68180b34de0a03e0"
+      }
+    ],
+    "handoff": {
+      "documentId": "1wYklJIz8zdI2ayADy21wFMnYuGBM23wdxrOUPPuSiTs",
+      "revisionId": "AHj4eMSzkQn08vk_gsHiPMLRr1o5PTJkWPq8JwFnX1IrIknrV7x8WXCQ8o2kK4Kbo464oI6g74RPlzL4-1EcdO1mhELUa7BPXnUJxLSoTMQ",
+      "title": "Chess.com 코치 한국어 인수인계 — v1.3.20 — 미번역 출처 및 공통 인사 검증 — 2026-12-06",
+      "readbackVerified": true
+    }
   },
   "liveChessVerified": false
 }
