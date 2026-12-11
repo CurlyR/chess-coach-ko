@@ -1,294 +1,83 @@
 {
-  "version": "1.3.20",
-  "recordedAtUTC": "2026-12-06T06:10:38.688568+00:00",
-  "userDate": "2026-12-06",
+  "version": "1.3.21",
+  "userDate": "2026-12-11",
+  "baselineCommit": "6abfa3f7182d7a0281afba0e986d907d8e6f4998",
   "review": {
-    "version": "1.3.19",
-    "scope": "all_725_previously_excluded_sources",
-    "total": 725,
-    "reviewed": 725,
-    "remainingUnreviewed": 0,
-    "approvedTemplatesAndExactSources": 717,
-    "reviewedSourceErrors": 8,
-    "generatedReviewedKeys": 5548,
-    "complete": true,
-    "unreviewedIDs": [],
-    "publicationTrackedSeparately": true,
-    "additionalScreenshotSources": 1
+    "reportRows": 333,
+    "uniqueReports": 260,
+    "newReportedEnglish": 25,
+    "previouslyCovered": 234,
+    "alreadyKorean": 1,
+    "additionalDaily": 80,
+    "additionalReviewFamily": 11,
+    "newReviewedTotal": 116,
+    "reviewMethod": "direct_english_source_comparison"
   },
   "activeDictionary": {
-    "version": "1.3.20",
-    "asOf": "2026-12-06",
-    "state": "active_dictionary_review_complete",
-    "uniqueUnreviewedSources": 0,
-    "openDriveReports": 0,
-    "reportedSnapshot": "50 unique v1.3.14 report texts retrieved 2026-12-06; tested in test-dec06.cjs",
-    "fullReviewComplete": true,
-    "videoAudioTranslated": false,
-    "note": "All original exclusions have been semantically reviewed. Runtime excluded keys include already-present concrete color expansions of impossible pawn retreat; these are not additional unreviewed originals.",
-    "uniqueActiveSources": 64226,
-    "excludedUniqueSources": 26,
-    "newSourceIssueExclusions": 3,
-    "heldSources": 0,
-    "allPreviouslyExcludedSourcesReviewed": true,
-    "reviewedExcludedOriginalSourceErrors": 8,
-    "knownSetupGreetingSources": 20,
-    "knownSetupGreetingUnreviewed": 0,
+    "uniqueActive": 64342,
+    "unreviewed": 0,
+    "held": 0,
+    "runtimeExcluded": 26,
+    "reviewedOriginalSourceErrors": 8,
     "siteWideUntranslatedZeroClaimed": false
   },
   "validation": {
-    "workingReviewAndNewTests": [
-      {
-        "pass": true,
-        "exact": 119868,
-        "composed": 119073,
-        "activeUnique": 64226,
-        "remainingActiveUnreviewed": 0,
-        "sourceIssueExcluded": 26,
-        "fullActiveReviewComplete": true,
-        "liveChessVerified": false
-      },
-      {
-        "pass": true,
-        "reviewedExcludedSources": 725,
-        "remainingExcludedUnreviewed": 0,
-        "reviewedSourceErrors": 8,
-        "generatedReviewedKeys": 5548,
-        "newerExplicitReviewedKeys": 20,
-        "unchangedOldEntries": 117214,
-        "activeUnique": 64226,
-        "remainingActiveUnreviewed": 0,
-        "exact": 16701,
-        "composed": 16701,
-        "domChecks": 42,
-        "safeRejectedFallbacks": [],
-        "liveChessVerified": false
-      },
-      {
-        "pass": true,
-        "avatarFixtures": 2,
-        "route": "/play/coach?source=play_nav",
-        "syntheticDOM": true,
-        "liveChessDOMVerified": false
-      },
-      {
-        "pass": true,
-        "sourceGreetings": 20,
-        "existingPreserved": 3,
-        "new": 17,
-        "exact": 60,
-        "composed": 60,
-        "dom": 20,
-        "upstreamOfflineMatch": true,
-        "liveChessVerified": false
-      }
-    ],
-    "independentSourceZipFullSuite": [
-      {
-        "pass": true,
-        "exact": 119868,
-        "composed": 119073,
-        "activeUnique": 64226,
-        "remainingActiveUnreviewed": 0,
-        "sourceIssueExcluded": 26,
-        "fullActiveReviewComplete": true,
-        "liveChessVerified": false
-      },
-      {
-        "pass": true,
-        "reviewedExcludedSources": 725,
-        "remainingExcludedUnreviewed": 0,
-        "reviewedSourceErrors": 8,
-        "generatedReviewedKeys": 5548,
-        "newerExplicitReviewedKeys": 20,
-        "unchangedOldEntries": 117214,
-        "activeUnique": 64226,
-        "remainingActiveUnreviewed": 0,
-        "exact": 16701,
-        "composed": 16701,
-        "domChecks": 42,
-        "safeRejectedFallbacks": [],
-        "liveChessVerified": false
-      },
-      {
-        "pass": true,
-        "avatarFixtures": 2,
-        "route": "/play/coach?source=play_nav",
-        "syntheticDOM": true,
-        "liveChessDOMVerified": false
-      },
-      {
-        "pass": true,
-        "sourceGreetings": 20,
-        "existingPreserved": 3,
-        "new": 17,
-        "exact": 60,
-        "composed": 60,
-        "dom": 20,
-        "upstreamOfflineMatch": true,
-        "liveChessVerified": false
-      }
-    ],
-    "finalZipManifestFiles": 248,
-    "finalZipManifestVerified": true,
-    "rebuiltReleaseHashesMatch": true,
-    "generatedTimestampOnlyChange": "installer-ready.json builtAt"
+    "workingBuild": "passed",
+    "workingFullReleaseSuite": "passed",
+    "independentZipSetupBuildReportedAndNewTests": "passed",
+    "manifestFiles": 263,
+    "finalArchiveManifestVerified": true,
+    "rebuildScriptMetaReadmeHashMatch": true,
+    "finalPackagingNote": "Only documentation count correction and non-semantic installer timestamp differ from first archive used for independent rebuild; final manifest and unchanged executable inputs verified in extracted folder.",
+    "newExact": 348,
+    "newComposed": 339,
+    "newSyntheticDOM": 348,
+    "reportedTranslated": 259,
+    "reportedAlreadyKorean": 1,
+    "fullReviewExact": 120216,
+    "fullReviewComposed": 119412,
+    "dailyOnlineGroups": 13,
+    "dailyOnlineSources": 130,
+    "liveChessDOMVerified": false
   },
-  "sourceInvestigation": {
-    "reportedGreetingOriginConfirmed": true,
-    "source": {
-      "sourceURL": "https://www.chess.com/r2/client-packages/play-computer/2026.11.10/play-computer.js",
-      "capturedDate": "2026-12-06",
-      "sourceFileSHA256": "b751df412bd1fce898c6404c8a88738c32fbed0a4ed78df6817d6f73e0aa6720",
-      "snapshotSHA256": "c1791c41d8d0b3c2fa5b4b30df9da2e5825f1f9011f9a9830ff8324c8ce71130",
-      "extraction": "Static literal calls in greeting-selection function; no execution of upstream JavaScript",
-      "functionAtCapture": "BK",
-      "selectorContext": "coach-selection-controller uses BK() when no configured introSpeech",
-      "sourceCount": 20,
-      "existingPreserved": 3,
-      "newTranslations": 17,
-      "liveDOMVerified": false
-    },
-    "translationKey": "English source literal",
-    "localeBranch": "currentCoach.locale language differs from page locale: source returned without translation lookup; actual user session locale unverified",
-    "api": "CoachesService/GetCoachSpeech statically traced; reported greeting comes from bundled BK() literals, not an observed API response",
-    "upstreamOnline": [
-      {
-        "pass": true,
-        "mode": "online",
-        "origin": "https://www.chess.com/r2/client-packages/play-computer/2026.11.10/play-computer.js",
-        "actualCount": 20,
-        "reviewedCount": 20,
-        "added": [],
-        "removed": [],
-        "remoteCodeExecuted": false
-      }
-    ],
-    "sourceInvestigationFile": "coach-corpus/translation/review-v1319/SOURCE-INVESTIGATION.md",
-    "permanentPolicy": "AGENTS.md",
-    "siteWideMissingZeroClaimed": false
-  },
-  "artifacts": {
+  "remainingInvestigation": [
+    "Live coach_speech_daily_puzzle config response",
+    "Server source of three daily puzzle titles",
+    "Composition origin of two reported review sentences",
+    "Other updated coach-asset families outside the three inspected groups"
+  ],
+  "videoAudioTranslated": false,
+  "files": {
     "coaches-ko.user.js": {
-      "bytes": 19638630,
-      "sha256": "d35ef416b4cab383810727327306fd1fc47342cac16ff1dfe0505f93fc0f233a"
+      "bytes": 19666550,
+      "sha256": "8f764fdf13b797a741b30f9ebc8f05b523e2b83eee0bb7a1d20b7a850aaf1885",
+      "md5": "ca4a43a64261a6697a2758cd0f53ec20"
     },
     "coaches-ko.meta.js": {
       "bytes": 820,
-      "sha256": "4314689c8fb5745423816baabba8d6f8bc310aa437d4927054e8db88210d485c"
+      "sha256": "2673a1569e60d65d8fa05b258862ddb10d5e2106455f01bd47c9eedef79f5876",
+      "md5": "806f08c8e4de6854f17bd5df7adeac28"
     },
     "README.md": {
-      "bytes": 11910,
-      "sha256": "f0fb38b583e3bea353254d10f76f9d4137f076c993acd72ef6d9fbc2aeb5db92"
+      "bytes": 12381,
+      "sha256": "b4afbfbfc5bf65bb4a1a695d21ae0f7dfdd6a1f18601ee6660ea15cd5996d0aa",
+      "md5": "24b74f0c0bd81ca8011b8842197c0a86"
     },
     "DEVELOPMENT.md": {
-      "bytes": 14843,
-      "sha256": "0776c3132a9b3d25620fd245dd0ef30b08ac99fdbc6b668d68180b34de0a03e0"
+      "bytes": 16401,
+      "sha256": "3e1c1dd2cc264a89589262c25aefd5dd45cbe4535b08f6c94d9c3a7351d48ac3",
+      "md5": "a545d5e846838c91429bbf2657e15bc2"
     },
-    "AGENTS.md": {
-      "bytes": 4542,
-      "sha256": "54e12cce4aea6d8f56f2bfca14cf58dffdca33e7aef2721f0162a7c46a9f73b4"
-    },
-    "chess-coach-ko-source-v1.3.20.zip": {
-      "bytes": 31352199,
-      "sha256": "7ef855f9acb7f2811e3e126a91349128c52f70e96f104f1a7575c84f4dd01692"
+    "chess-coach-ko-source-v1.3.21.zip": {
+      "bytes": 31336401,
+      "sha256": "43c3859226474e7c39e39138129a9e413a2d2cc605064624c923bb3d459b9907",
+      "md5": "87f320cb1add0b163b6d00d7e7396194"
     }
-  },
-  "automaticUpdate": {
-    "sameURLsNameAndNamespace": true,
-    "reinstallationRequired": false
   },
   "github": {
-    "status": "verified",
-    "artifactCommit": "04e5bfdbbbf448bb4a3971579435b03d1f0418cf",
-    "commitPinned": {
-      "coaches-ko.user.js": {
-        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/04e5bfdbbbf448bb4a3971579435b03d1f0418cf/coaches-ko.user.js",
-        "bytes": 19638630,
-        "sha256": "d35ef416b4cab383810727327306fd1fc47342cac16ff1dfe0505f93fc0f233a",
-        "matches": true
-      },
-      "coaches-ko.meta.js": {
-        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/04e5bfdbbbf448bb4a3971579435b03d1f0418cf/coaches-ko.meta.js",
-        "bytes": 820,
-        "sha256": "4314689c8fb5745423816baabba8d6f8bc310aa437d4927054e8db88210d485c",
-        "matches": true
-      },
-      "README.md": {
-        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/04e5bfdbbbf448bb4a3971579435b03d1f0418cf/README.md",
-        "bytes": 11910,
-        "sha256": "f0fb38b583e3bea353254d10f76f9d4137f076c993acd72ef6d9fbc2aeb5db92",
-        "matches": true
-      },
-      "DEVELOPMENT.md": {
-        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/04e5bfdbbbf448bb4a3971579435b03d1f0418cf/DEVELOPMENT.md",
-        "bytes": 14843,
-        "sha256": "0776c3132a9b3d25620fd245dd0ef30b08ac99fdbc6b668d68180b34de0a03e0",
-        "matches": true
-      },
-      "AGENTS.md": {
-        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/04e5bfdbbbf448bb4a3971579435b03d1f0418cf/AGENTS.md",
-        "bytes": 4542,
-        "sha256": "54e12cce4aea6d8f56f2bfca14cf58dffdca33e7aef2721f0162a7c46a9f73b4",
-        "matches": true
-      },
-      "chess-coach-ko-source-v1.3.20.zip": {
-        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/04e5bfdbbbf448bb4a3971579435b03d1f0418cf/chess-coach-ko-source-v1.3.20.zip",
-        "bytes": 31352199,
-        "sha256": "7ef855f9acb7f2811e3e126a91349128c52f70e96f104f1a7575c84f4dd01692",
-        "matches": true
-      }
-    },
-    "main": {
-      "coaches-ko.user.js": {
-        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/main/coaches-ko.user.js",
-        "bytes": 19638630,
-        "sha256": "d35ef416b4cab383810727327306fd1fc47342cac16ff1dfe0505f93fc0f233a",
-        "matches": true
-      },
-      "coaches-ko.meta.js": {
-        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/main/coaches-ko.meta.js",
-        "bytes": 820,
-        "sha256": "4314689c8fb5745423816baabba8d6f8bc310aa437d4927054e8db88210d485c",
-        "matches": true
-      }
-    }
+    "state": "pending"
   },
   "drive": {
-    "status": "verified",
-    "sameIDsPreserved": true,
-    "files": [
-      {
-        "id": "13HRDIpwOXjDjoHqMru6pZczwnHAD_Va3",
-        "name": "chess-coach-ko-source-v1.3.20.zip",
-        "bytes": 31352199,
-        "sha256": "7ef855f9acb7f2811e3e126a91349128c52f70e96f104f1a7575c84f4dd01692"
-      },
-      {
-        "id": "13NpzTjelBm7cAuQpTR0UqhkB0GDMj9K_",
-        "name": "Chess_코치_검수_출처조사_이어하기_v1.3.20.zip",
-        "bytes": 31352199,
-        "sha256": "7ef855f9acb7f2811e3e126a91349128c52f70e96f104f1a7575c84f4dd01692"
-      },
-      {
-        "id": "1sqOvdEDPv9axJ3Lyx35JO-lDca2cIAus",
-        "name": "coaches-ko.user.js",
-        "bytes": 19638630,
-        "sha256": "d35ef416b4cab383810727327306fd1fc47342cac16ff1dfe0505f93fc0f233a"
-      },
-      {
-        "id": "1n1PkISU1qsDn3n9Ly4ES951ffwEr_S_c",
-        "name": "DEVELOPMENT.md",
-        "bytes": 14843,
-        "sha256": "0776c3132a9b3d25620fd245dd0ef30b08ac99fdbc6b668d68180b34de0a03e0"
-      }
-    ],
-    "handoff": {
-      "documentId": "1wYklJIz8zdI2ayADy21wFMnYuGBM23wdxrOUPPuSiTs",
-      "revisionId": "AHj4eMSzkQn08vk_gsHiPMLRr1o5PTJkWPq8JwFnX1IrIknrV7x8WXCQ8o2kK4Kbo464oI6g74RPlzL4-1EcdO1mhELUa7BPXnUJxLSoTMQ",
-      "title": "Chess.com 코치 한국어 인수인계 — v1.3.20 — 미번역 출처 및 공통 인사 검증 — 2026-12-06",
-      "readbackVerified": true
-    }
-  },
-  "liveChessVerified": false
+    "state": "pending"
+  }
 }
