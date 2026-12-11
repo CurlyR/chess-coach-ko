@@ -75,9 +75,78 @@
     }
   },
   "github": {
-    "state": "pending"
+    "state": "verified",
+    "artifactCommit": "17165dc85bf29cab9888c9339fa101953b113de9",
+    "pinnedFiles": [
+      {
+        "file": "coaches-ko.user.js",
+        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/17165dc85bf29cab9888c9339fa101953b113de9/coaches-ko.user.js",
+        "sha256": "8f764fdf13b797a741b30f9ebc8f05b523e2b83eee0bb7a1d20b7a850aaf1885",
+        "bytes": 19666550
+      },
+      {
+        "file": "coaches-ko.meta.js",
+        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/17165dc85bf29cab9888c9339fa101953b113de9/coaches-ko.meta.js",
+        "sha256": "2673a1569e60d65d8fa05b258862ddb10d5e2106455f01bd47c9eedef79f5876",
+        "bytes": 820
+      },
+      {
+        "file": "README.md",
+        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/17165dc85bf29cab9888c9339fa101953b113de9/README.md",
+        "sha256": "b4afbfbfc5bf65bb4a1a695d21ae0f7dfdd6a1f18601ee6660ea15cd5996d0aa",
+        "bytes": 12381
+      },
+      {
+        "file": "DEVELOPMENT.md",
+        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/17165dc85bf29cab9888c9339fa101953b113de9/DEVELOPMENT.md",
+        "sha256": "3e1c1dd2cc264a89589262c25aefd5dd45cbe4535b08f6c94d9c3a7351d48ac3",
+        "bytes": 16401
+      },
+      {
+        "file": "chess-coach-ko-source-v1.3.21.zip",
+        "url": "https://raw.githubusercontent.com/CurlyR/chess-coach-ko/17165dc85bf29cab9888c9339fa101953b113de9/chess-coach-ko-source-v1.3.21.zip",
+        "sha256": "43c3859226474e7c39e39138129a9e413a2d2cc605064624c923bb3d459b9907",
+        "bytes": 31336401
+      }
+    ],
+    "mainMetadataVersion": "1.3.21",
+    "mainMetadataStale": false
   },
   "drive": {
-    "state": "pending"
-  }
+    "state": "verified",
+    "sameFileIDsPreserved": true,
+    "files": [
+      {
+        "id": "13HRDIpwOXjDjoHqMru6pZczwnHAD_Va3",
+        "title": "chess-coach-ko-source-v1.3.21.zip",
+        "bytes": 31336401,
+        "sha256": "43c3859226474e7c39e39138129a9e413a2d2cc605064624c923bb3d459b9907",
+        "md5": "87f320cb1add0b163b6d00d7e7396194"
+      },
+      {
+        "id": "13NpzTjelBm7cAuQpTR0UqhkB0GDMj9K_",
+        "title": "Chess_코치_검수_출처조사_이어하기_v1.3.21.zip",
+        "bytes": 31336401,
+        "sha256": "43c3859226474e7c39e39138129a9e413a2d2cc605064624c923bb3d459b9907",
+        "md5": "87f320cb1add0b163b6d00d7e7396194"
+      },
+      {
+        "id": "1sqOvdEDPv9axJ3Lyx35JO-lDca2cIAus",
+        "title": "coaches-ko.user.js",
+        "bytes": 19666550,
+        "sha256": "8f764fdf13b797a741b30f9ebc8f05b523e2b83eee0bb7a1d20b7a850aaf1885",
+        "md5": "ca4a43a64261a6697a2758cd0f53ec20"
+      },
+      {
+        "id": "1n1PkISU1qsDn3n9Ly4ES951ffwEr_S_c",
+        "title": "DEVELOPMENT.md",
+        "bytes": 16401,
+        "sha256": "3e1c1dd2cc264a89589262c25aefd5dd45cbe4535b08f6c94d9c3a7351d48ac3",
+        "md5": "a545d5e846838c91429bbf2657e15bc2"
+      }
+    ],
+    "handoffDocument": "https://docs.google.com/document/d/1wYklJIz8zdI2ayADy21wFMnYuGBM23wdxrOUPPuSiTs",
+    "handoffDocReadbackVerified": true
+  },
+  "deploymentComplete": true
 }
